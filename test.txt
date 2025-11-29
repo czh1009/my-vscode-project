@@ -1,0 +1,17 @@
+Hello, welcome to the C++ programming world!
+This is a simple test file for our file statistics tool.
+
+We are learning C++ and Python in this project.
+C++ is powerful for system programming.
+Python is great for data analysis and visualization.
+
+Hello again! This is another paragraph with some repeated words.
+We hope this tool will be useful for your learning.
+The tool can count lines, words, and find frequent words.
+
+Let's test with more words: code, program, algorithm, data, structure.
+Code is important in programming. Program and algorithm are related.
+Data structure is fundamental in computer science.
+
+Hello world! Code program algorithm data structure.
+These words appear multiple times for testing purposes.
